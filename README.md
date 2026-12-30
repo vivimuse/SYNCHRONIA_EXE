@@ -5,6 +5,10 @@ One Julia file computes the music, the sound and the video.
 
 ![Seven dots pull each other into sync while they play](preview.gif)
 
+[01 - INITIAL ENGINE](./SYNCHRONIA_1.jl)<br>
+[02 - IS RUNNING](./SYNCHRONIA_2.jl)<br>
+**[03 - THE A - FINAL CODE](./SYNCHRONIA_3.jl)**
+
 By VIVIMUSE
 
 ## How it works
