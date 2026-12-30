@@ -42,27 +42,27 @@ $$m = 63.25 + 5.125\,\sin\left(\frac{75.398}{12.875} + \pi\cdot(-0.3455)\right) 
 Install [Julia](https://julialang.org/downloads/), then:
 
 ```
-julia SYNCHRONIA_horizontal.jl
+julia SYNCHRONIA_3.jl
 ```
 
 The first run downloads two packages, Cairo and FFMPEG, so it needs an internet connection.
 No sample library is needed: all sounds are generated in the code.
 
-The results appear in `SYNCHRONIA_horizontal_output`:
+The results appear in `SYNCHRONIA_output`:
 
 | File | Content |
 |---|---|
-| `SYNCHRONIA_horizontal.mp4` | video, 1920×1080, 30 fps, 1:32 |
-| `SYNCHRONIA_horizontal.wav` | sound, 48 kHz, 24 bit |
-| `SYNCHRONIA_horizontal.mid` | all notes as MIDI |
-| `SYNCHRONIA_horizontal_notes.csv` | every note with its time, θ/q, p and m |
+| `SYNCHRONIA.mp4` | video, 1920×1080, 30 fps, 1:32 |
+| `SYNCHRONIA.wav` | sound, 48 kHz, 24 bit |
+| `SYNCHRONIA.mid` | all notes as MIDI |
+| `SYNCHRONIA_notes.csv` | every note with its time, θ/q, p and m |
 
 Faster options:
 
 ```
-julia SYNCHRONIA_horizontal.jl --check    # only check the mathematics
-julia SYNCHRONIA_horizontal.jl --midi     # MIDI and the table of notes
-julia SYNCHRONIA_horizontal.jl --audio    # sound without video
+julia SYNCHRONIA_3.jl --check    # only check the mathematics
+julia SYNCHRONIA_3.jl --midi     # MIDI and the table of notes
+julia SYNCHRONIA_3.jl --audio    # sound without video
 ```
 
 ## What you see
